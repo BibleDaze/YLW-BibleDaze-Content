@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sync": {
     "status": "imported",
-    "at": "2026-12-30T14:11:07.249Z",
+    "at": "2026-12-30T23:33:52.988Z",
     "note": "3/3 collections imported; 48/48 video sources recognized."
   },
   "items": [
@@ -91,11 +91,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/why-some-prayers-go-unanswered-what-the-bible-actually-says",
       "date": "2026-09-05",
       "author": "Colton Hadley (Bible Daze)",
-      "topic": "Christian Living",
+      "topic": "Christian Living & Character",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1788651078499-P9U49TATSTG7CQT9TPUQ/79867817-3b1e-4745-9e0b-6aa5a4d6a998.png",
       "topics": [
-        "Christian Living",
+        "Christian Living & Character",
         "unanswered prayer",
         "prayer",
         "sin and prayer",
@@ -215,7 +215,7 @@
       "id": "sermon-the-deceptive-heart",
       "kind": "videos",
       "ministry": "YLW",
-      "title": "The Deceptive Heart | Rick Shabi",
+      "title": "The Deceptive Heart",
       "description": "How well do we truly know the motives lurking within our own minds? In \"The Deceptive Heart,\" Rick Shabi explores Jeremiah 17:9 and Romans 8:7, unpacking the subtle ways natural human reasoning can deceive us and why true spiritual growth requires honest, ongoing self-examination before God.",
       "url": "https://www.yourlivingword.com/sermons/v/the-deceptive-heart",
       "date": "2026-08-07",
@@ -256,12 +256,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/sign-of-the-cut-is-the-sabbath-optional",
       "date": "2026-08-03",
       "author": "Patrick Shabi",
-      "topic": "Sabbath",
+      "topic": "God's Law & The Sabbath",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1785671801775-L0YDAB42VBC9Z9VHE8UK/The+Sign+of+the+Cut+article+master+image.jpg",
       "topics": [
-        "Sabbath",
-        "The Sabbath"
+        "God's Law & The Sabbath"
       ],
       "featured": true
     },
@@ -274,11 +273,12 @@
       "url": "https://www.yourlivingword.com/study-page-master/the-law-of-god",
       "date": "2026-06-27",
       "author": "Colton Hadley (Bible Daze)",
-      "topic": "Foundations",
+      "topic": "God's Law & The Sabbath",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1782594139076-YFEEB2KR7O42I9HREIO6/6364b053-52fd-4bce-9e9d-01c96bdc20c8.png",
       "topics": [
-        "Foundations"
+        "God's Law & The Sabbath",
+        "Foundations & Core Doctrine"
       ],
       "featured": true
     },
@@ -743,11 +743,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/how-to-define-walking-in-the-spirit",
       "date": "2026-02-23",
       "author": "Colton Hadley (Bible Daze)",
-      "topic": "Foundations",
+      "topic": "Christian Living & Character",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1771263945384-2RIZRYESO2BN0MYZ7AZL/How+to+Define+%27Walking+in+the+Spirit%27.png",
       "topics": [
-        "Foundations"
+        "Christian Living & Character"
       ],
       "featured": true
     },
@@ -764,8 +764,7 @@
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1744229144621-97DTLW0ASLC9N1HU7SBI/God%27s+Biblical+Feasts.jpg",
       "topics": [
-        "God's Biblical Feasts",
-        "The Biblical Feasts"
+        "God's Biblical Feasts"
       ],
       "featured": true
     },
@@ -778,14 +777,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/sabbath",
       "date": "2026-02-17",
       "author": "Patrick Shabi",
-      "topic": "Sabbath",
+      "topic": "God's Law & The Sabbath",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1744229233112-FKL0CPN1OVQTJLYHOEBC/The+Sabbath.jpg",
       "topics": [
-        "Sabbath",
-        "God's Biblical Feasts",
-        "The Sabbath",
-        "The Biblical Feasts"
+        "God's Law & The Sabbath"
       ],
       "featured": true
     },
@@ -802,8 +798,7 @@
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1744229381465-IBOFBZJD7AXOM8O0A5LJ/The+Passover.jpg",
       "topics": [
-        "God's Biblical Feasts",
-        "The Biblical Feasts"
+        "God's Biblical Feasts"
       ],
       "featured": false
     },
@@ -816,12 +811,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/saturday-sabbath-vs-sunday-sacredness",
       "date": "2026-02-16",
       "author": "Colton Hadley (Bible Daze)",
-      "topic": "Sabbath",
+      "topic": "God's Law & The Sabbath",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1782326356313-QN0G0MNEPCPTNQ4LQDG8/Convert%27s%2BCatechism%2Bof%2BCatholic%2BDoctine%2B%28Part%2B1%29.webp",
       "topics": [
-        "Sabbath",
-        "The Sabbath"
+        "God's Law & The Sabbath"
       ],
       "featured": false
     },
@@ -872,8 +866,7 @@
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1748914057135-W0R6SKB4IPQJWSN5A57A/Pentecost.png",
       "topics": [
-        "God's Biblical Feasts",
-        "The Biblical Feasts"
+        "God's Biblical Feasts"
       ],
       "featured": false
     },
@@ -907,8 +900,7 @@
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1758548125132-XB1N2KF5HFB0PZQIRDC1/Feast+of+Trumpets.png",
       "topics": [
-        "God's Biblical Feasts",
-        "The Biblical Feasts"
+        "God's Biblical Feasts"
       ],
       "featured": false
     },
@@ -925,8 +917,7 @@
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1759267044263-S3SPSIS6O300P4GNXNUS/The+Day+of+Atonement.png",
       "topics": [
-        "God's Biblical Feasts",
-        "The Biblical Feasts"
+        "God's Biblical Feasts"
       ],
       "featured": false
     },
@@ -943,8 +934,7 @@
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1759847791879-8IUBLBUCHBT23WGO4I6M/The+Feast+of+Tabernacles.png",
       "topics": [
-        "God's Biblical Feasts",
-        "The Biblical Feasts"
+        "God's Biblical Feasts"
       ],
       "featured": false
     },
@@ -1076,11 +1066,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/origins-of-baptism",
       "date": "2025-11-10",
       "author": "Patrick Shabi",
-      "topic": "Baptism",
+      "topic": "Foundations & Core Doctrine",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1764096857497-USVC75B7QKWHKH3EDYAU/Where+Our+Hope+Begins+2+copy.png",
       "topics": [
-        "Baptism"
+        "Foundations & Core Doctrine"
       ],
       "featured": true
     },
@@ -1093,11 +1083,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/washing-away-of-sin",
       "date": "2025-11-09",
       "author": "Patrick Shabi",
-      "topic": "Baptism",
+      "topic": "Foundations & Core Doctrine",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1764096833986-4B6X4WV6OE3G7YH3QNHP/Where+Our+Hope+Begins+2.png",
       "topics": [
-        "Baptism"
+        "Foundations & Core Doctrine"
       ],
       "featured": false
     },
@@ -1110,11 +1100,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/mikveh",
       "date": "2025-11-08",
       "author": "Patrick Shabi",
-      "topic": "Baptism",
+      "topic": "Foundations & Core Doctrine",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1764096896385-VK8565AGGURSO8510M2U/Where+Our+Hope+Begins+3+copy+3.png",
       "topics": [
-        "Baptism"
+        "Foundations & Core Doctrine"
       ],
       "featured": false
     },
@@ -1127,11 +1117,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/intertestamental-period",
       "date": "2025-11-07",
       "author": "Patrick Shabi",
-      "topic": "Baptism",
+      "topic": "Foundations & Core Doctrine",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1764096929741-LO1F1YKK4JS8700J5PIG/Where+Our+Hope+Begins+4+copy+4.png",
       "topics": [
-        "Baptism"
+        "Foundations & Core Doctrine"
       ],
       "featured": false
     },
@@ -1144,11 +1134,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/hope-jesus-christ-healings",
       "date": "2025-11-05",
       "author": "Patrick Shabi",
-      "topic": "Baptism",
+      "topic": "Foundations & Core Doctrine",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1764096956774-N19RYFN7RK9FYU3WO2BE/Where+Our+Hope+Begins+5+copy+5.png",
       "topics": [
-        "Baptism"
+        "Foundations & Core Doctrine"
       ],
       "featured": false
     },
@@ -1161,11 +1151,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/water-into-wine",
       "date": "2025-11-04",
       "author": "Patrick Shabi",
-      "topic": "Baptism",
+      "topic": "Foundations & Core Doctrine",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1764096986670-OOFN775SYJ2H57EGKZLD/Where+Our+Hope+Begins+6+copy+6.png",
       "topics": [
-        "Baptism"
+        "Foundations & Core Doctrine"
       ],
       "featured": false
     },
@@ -1178,11 +1168,11 @@
       "url": "https://www.yourlivingword.com/study-page-master/conclusion-hope-in-what-was-promised",
       "date": "2025-11-03",
       "author": "Patrick Shabi",
-      "topic": "Baptism",
+      "topic": "Foundations & Core Doctrine",
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1764097011840-NVCO6BDB4JTFDPBTKR65/Where+Our+Hope+Begins+7+copy+7.png",
       "topics": [
-        "Baptism"
+        "Foundations & Core Doctrine"
       ],
       "featured": false
     },
@@ -1199,8 +1189,7 @@
       "category": "",
       "image": "https://images.squarespace-cdn.com/content/v1/66578e432d23a46a6956ab09/1760401349126-H5ZQM09IBHZ8MJ0MFB0D/The+Eighth+Day.png",
       "topics": [
-        "God's Biblical Feasts",
-        "The Biblical Feasts"
+        "God's Biblical Feasts"
       ],
       "featured": false
     },
